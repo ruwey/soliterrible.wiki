@@ -18,4 +18,8 @@ all of this is in order of which it probably should be done, assigned some jobs 
   * [ ] Deck Function (Flip by one or three and recycle)
   * [ ] Ensure Tableau cards are opposite and descending
   * [ ] Foundation is correct
-  * [ ] Win condition? 
+  * [ ] Win condition?
+* [ ] Check If Game Is Lost/solvable. This could also be something like give the user a hint. Not sure what algos exist but sure they do - A?
+* [ ] Main Menu - G
+  * [ ] Loading Animation? 
+* [ ] Further Card Design/Drawing Optimization - G
