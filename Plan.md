@@ -14,8 +14,8 @@ This is probably where we should stick todos and such
   * [ ] Orientation 
   * [ ] Num displayed
 * [ ] Different views 
-  * Main menu
-  * Board itself to display
+  * [ ] Main menu
+  * [ ] Board itself to display
 
 ## Todo
 all of this is in order of which it probably should be done, assigned some jobs tho that isn't sent in stone (obv)
