@@ -23,3 +23,7 @@ all of this is in order of which it probably should be done, assigned some jobs 
 * [ ] Main Menu - G
   * [ ] Loading Animation? 
 * [ ] Further Card Design/Drawing Optimization - G
+
+## Important Wiki Pages
+- [drag and drop](https://developer.android.com/guide/topics/ui/drag-drop)
+- [drawables expl](https://developer.android.com/guide/topics/graphics/drawables)
