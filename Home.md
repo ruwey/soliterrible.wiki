@@ -4,7 +4,7 @@ This is probably where we should stick todos and such
 [Helpful Rules Page/Glossary](https://bicyclecards.com/how-to-play/solitaire/)
 
 ## Classes
-* [X] Card class - Store what a card is
+* [ ] Card class - Store what a card is
   * [ ] Draw
   * [ ] Value
   * [ ] Flipped
