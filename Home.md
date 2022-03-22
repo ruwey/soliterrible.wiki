@@ -38,6 +38,7 @@ all of this is in order of which it probably should be done, assigned some jobs 
 * [ ] Main Menu - G
   * [ ] Loading Animation? 
 * [ ] Further Card Design/Drawing Optimization - G
+* [ ] The ability to save the state of an unfinished game such that it survives app destruction - ?
 
 ## Important Wiki Pages
 - [drag and drop](https://developer.android.com/guide/topics/ui/drag-drop)
